@@ -16,8 +16,8 @@ ILove to travel
 
 |so.no|place|day|
 |------|----|---|
-1|ooty|13022021|
-2|manali|13022021|
+1|ooty|13/02/2021|
+2|manali|13/02/2021|
 
 
 
